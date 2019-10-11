@@ -2,71 +2,70 @@ Tiles are different pixelated squares that the player can place down in their wo
 
 # List of Tiles
 
-* 1. * Grass
-* 1. * Stone
-* 1. * Dirt 
-* 1. * Sand
-* 1. * Wood
-* 1. * Brick
-* 1. * Stone Brick
-* 1. * Wool
-* 1. * Metal
-* 1. * Themed
-* 1. * Water 
-* 1. * Lava
-* 1. * Dark Brick
-* 1. * Mario Grass
-* 1. * Mario Stone
-* 1. * Mario Dirt
-* 1. * Mario Sand
-* 1. * Mario Wood
-* 1. * Mario Brick
-* 1. * Mario Stone Brick
-* 1. * Mario Wool
-* 1. * Mario Metal
-* 1. * Mario Themed
-* 1. * Medieval Grass
-* 1. * Medieval Stone
-* 1. * Medieval Dirt
-* 1. * Medieval Sand
-* 1. * Medieval Wood
-* 1. * Medieval Brick
-* 1. * Medieval Stone Brick
-* 1. * Medieval Wool
-* 1. * Medieval Metal
-* 1. * Medieval Themed
-* 1. * Simple Grass
-* 1. * Simple Stone
-* 1. * Simple Dirt
-* 1. * Simple Sand
-* 1. * Simple Wood
-* 1. * Simple Brick
-* 1. * Simple Stone Brick
-* 1. * Simple Wool
-* 1. * Simple Metal
-* 1. * Simple Themed
-* 1. * Cartoon Grass
-* 1. * Cartoon Stone
-* 1. * Cartoon Dirt
-* 1. * Cartoon Sand
-* 1. * Cartoon Wood
-* 1. * Cartoon Brick
-* 1. * Cartoon Stone Brick
-* 1. * Cartoon Wool
-* 1. * Cartoon Metal
-* 1. * Cartoon Themed
-* 1. * "!" Tile
-* 1. * Swamp Grass
-* 1. * Flower Grass
-* 1. * Creepy Grass
-* 1. * Creepy Stone
-* 1. * Creepy Dirt
-* 1. * Creepy Sand
-* 1. * Creepy Wood
-* 1. * Creepy Brick
-* 1. * Creepy Stone Brick
-* 1. * Creepy Wool
-* 1. * Creepy Metal
-* 1. * Creepy Themed
-* 1. * Jack O' Lantern
+* Grass
+* Stone
+* Dirt 
+* Sand
+* Wood
+* Brick
+* Stone Brick
+* Wool
+* Metal
+* Themed
+* Water 
+* Lava
+* Dark Brick
+* Mario Grass
+* Mario Stone
+* Mario Dirt
+* Mario Sand
+* Mario Wood
+* Mario Brick
+* Mario Stone Brick
+* Mario Wool
+* Mario Metal
+* Mario Themed
+* Medieval Grass
+* Medieval Stone
+* Medieval Dirt
+* Medieval Sand
+* Medieval Wood
+* Medieval Brick
+* Medieval Stone Brick
+* Medieval Wool
+* Medieval Metal
+* Medieval Themed
+* Simple Grass
+* Simple Stone
+* Simple Dirt
+* Simple Sand
+* Simple Wood
+* Simple Brick
+* Simple Stone Brick
+* Simple Wool
+* Simple Metal
+* Simple Themed
+* Cartoon Grass
+* Cartoon Stone
+* Cartoon Dirt
+* Cartoon Sand
+* Cartoon Wood
+* Cartoon Brick
+* Cartoon Stone Brick* Cartoon Wool
+* Cartoon Metal
+* Cartoon Themed
+* "!" Tile
+* Swamp Grass
+* Flower Grass
+* Creepy Grass
+* Creepy Stone
+* Creepy Dirt
+* Creepy Sand
+* Creepy Wood
+* Creepy Brick
+* Creepy Stone Brick
+* Creepy Wool
+* Creepy Metal
+* Creepy Themed
+* Jack O' Lantern
 
