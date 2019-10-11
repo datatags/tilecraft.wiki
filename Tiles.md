@@ -1,0 +1,1 @@
+Tiles are different pixelated squares that the player can place down in their worlds to create various structures. The tiles are 15x15 and can be placed along a grid of 11x15. 
