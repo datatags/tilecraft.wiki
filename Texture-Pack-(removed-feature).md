@@ -1,4 +1,4 @@
-Texture Packs were a feature that would change the look of the original 10 tiles available at the time, as well as changing the interface. They were originally added in _TileCraft 1.2 - The Texture Pack Manager Update_, and were removed in _TileCraft 1.8 - The Organized Update_, replaced by Interface Packs. 
+Texture Packs were a feature that would change the look of the original 10 tiles available at the time, as well as changing the interface looked. They were originally added in _TileCraft 1.2 - The Texture Pack Manager Update_, and were removed in _TileCraft 1.8 - The Organized Update_, being replaced by Interface Packs. 
 
 # Usage 
 
