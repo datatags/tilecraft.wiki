@@ -92,6 +92,21 @@ Tiles are different pixelated squares that the player can place down in their wo
 ## TileCraft 1.1 - Christmas 2016 Update
 * + Added "Lighted" Tile (Old name for the Themed Tile)
 * * Updated Sand texture
+## TileCraft 1.2 - The Texture Pack Manager Update
+* + With the addition of the texture pack manager, the tiles from the Super Mario pack are added to the game. 
+## TileCraft 1.3 - The Sound Update
+* + Tiles now have sounds
+## TileCraft 1.4 - The Buy! Draw! Pause! Throw It Away! Update
+* + Tiles can now be clicked and dragged to place them
+* Prevented tiles from being placed on top of each other
+## TileCraft 1.5 - The Simple Update
+*  + Added the Simple Texture Pack tiles made by SuperSamuel25MC
+## TileCraft 1.6 - The Cartoon Update
+* + Added the Cartoon Texture Pack tiles
+## Tilecraft 1.7 - The Helpful Update
+* + Changed the Stone tile texture
+
+
 
 
 
