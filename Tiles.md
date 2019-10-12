@@ -69,3 +69,12 @@ Tiles are different pixelated squares that the player can place down in their wo
 * Creepy Themed
 * Jack O' Lantern
 
+# History
+## TileCraft Beta
+* + Added Grass Tile
+* + Added Stone Tile
+* At this point in time, tiles could be placed on top of each other.
+* The Player couldn't press and hold the mouse to place tiles either. 
+## TileCraft Beta - Save Feature Test
+
+
