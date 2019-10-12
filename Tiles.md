@@ -70,11 +70,28 @@ Tiles are different pixelated squares that the player can place down in their wo
 * Jack O' Lantern
 
 # History
-## TileCraft Beta
+## TileCraft Beta 0.0
 * + Added Grass Tile
 * + Added Stone Tile
 * At this point in time, tiles could be placed on top of each other.
 * The Player couldn't press and hold the mouse to place tiles either. 
-## TileCraft Beta - Save Feature Test
+## TileCraft Beta - 0.1
+* Attempt to fix tiles being placed on each other.
+## TileCraft Beta - 0.1.1
+* + Added Dirt Tile
+## TileCraft Beta - 0.1.2 Save Feature Test
+* + Added Saving and Importing worlds
+## Tilecraft Beta - 0.1.3
+* + Added sand
+* + Added wood
+## TileCraft 1.0 
+* + Added Bricks
+* + Added Stone Bricks
+* + Added Cloth
+* + Added Metal
+## TileCraft 1.1 - Christmas 2016 Update
+* + Added "Lighted" Tile (Old name for the Themed Tile)
+* * Updated Sand texture
+
 
 
