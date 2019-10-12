@@ -105,6 +105,16 @@ Tiles are different pixelated squares that the player can place down in their wo
 * + Added the Cartoon Texture Pack tiles
 ## Tilecraft 1.7 - The Helpful Update
 * + Changed the Stone tile texture
+## TileCraft 1.8 - The Organized Update
+* + Added a palette for better selection of tiles 
+* + Added water tile 
+* + Added lava tile 
+* + Added dark stone tile 
+* + You can now assign tiles to the number key selection
+## TileCraft 1.9 - The New Update
+* + Added 3.0 Tile 
+* + Added Swamp Grass Tile 
+* + Added Flower Grass Tile
 
 
 
