@@ -71,50 +71,50 @@ Tiles are different pixelated squares that the player can place down in their wo
 
 # History
 ## TileCraft Beta 0.0
-* + Added Grass Tile
-* + Added Stone Tile
+* \+ Added Grass Tile
+* \+ Added Stone Tile
 * At this point in time, tiles could be placed on top of each other.
 * The Player couldn't press and hold the mouse to place tiles either. 
 ## TileCraft Beta - 0.1
-* Attempt to fix tiles being placed on each other.
+* \* Attempt to fix tiles being placed on each other.
 ## TileCraft Beta - 0.1.1
-* + Added Dirt Tile
+* \+ Added Dirt Tile
 ## TileCraft Beta - 0.1.2 Save Feature Test
-* + Added Saving and Importing worlds
+* \+ Added Saving and Importing worlds
 ## Tilecraft Beta - 0.1.3
-* + Added sand
-* + Added wood
+* \+ Added sand
+* \+ Added wood
 ## TileCraft 1.0 
-* + Added Bricks
-* + Added Stone Bricks
-* + Added Cloth
-* + Added Metal
+* \+ Added Bricks
+* \+ Added Stone Bricks
+* \+ Added Cloth
+* \+ Added Metal
 ## TileCraft 1.1 - Christmas 2016 Update
-* + Added "Lighted" Tile (Old name for the Themed Tile)
-* * Updated Sand texture
+* \+ Added "Lighted" Tile (Old name for the Themed Tile)
+* \* Updated Sand texture
 ## TileCraft 1.2 - The Texture Pack Manager Update
-* + With the addition of the texture pack manager, the tiles from the Super Mario pack are added to the game. 
+* \+ With the addition of the texture pack manager, the tiles from the Super Mario pack are added to the game. 
 ## TileCraft 1.3 - The Sound Update
-* + Tiles now have sounds
+* \+ Tiles now have sounds
 ## TileCraft 1.4 - The Buy! Draw! Pause! Throw It Away! Update
-* + Tiles can now be clicked and dragged to place them
-* Prevented tiles from being placed on top of each other
+* \+ Tiles can now be clicked and dragged to place them
+* \* Prevented tiles from being placed on top of each other
 ## TileCraft 1.5 - The Simple Update
-*  + Added the Simple Texture Pack tiles made by SuperSamuel25MC
+* \+ Added the Simple Texture Pack tiles made by SuperSamuel25MC
 ## TileCraft 1.6 - The Cartoon Update
-* + Added the Cartoon Texture Pack tiles
+* \+ Added the Cartoon Texture Pack tiles
 ## Tilecraft 1.7 - The Helpful Update
-* + Changed the Stone tile texture
+* \+ Changed the Stone tile texture
 ## TileCraft 1.8 - The Organized Update
-* + Added a palette for better selection of tiles 
-* + Added water tile 
-* + Added lava tile 
-* + Added dark stone tile 
-* + You can now assign tiles to the number key selection
+* \+ Added a palette for better selection of tiles 
+* \+ Added water tile 
+* \+ Added lava tile 
+* \+ Added dark stone tile 
+* \+ You can now assign tiles to the number key selection
 ## TileCraft 1.9 - The New Update
-* + Added 3.0 Tile 
-* + Added Swamp Grass Tile 
-* + Added Flower Grass Tile
+* \+ Added 3.0 Tile 
+* \+ Added Swamp Grass Tile 
+* \+ Added Flower Grass Tile
 
 
 
