@@ -6,8 +6,10 @@ In TileCraft 2.0, the game will recieve a major code rewrite, making the game ru
 
 ## Comfirmed Features
 
+* Added Support for Mobile Devices
 * Save and Import codes are now better, and shorter
 * Added Leaves 
 * Added Ice
 * Added colored cloth with 13 colors to choose from
+* Minor Design Changes
 
