@@ -1,4 +1,4 @@
-Tiles are different pixelated squares that the player can place down in their worlds to create various structures. The tiles are 15x15 and can be placed along a grid of 11x15. Most tiles are static and don't animate or have any sort of effect, however, some like water and lava, have a flowing animation. As of the latest update, there are a total of 67 different tiles. 
+Tiles are different pixelated squares that the player can place down in their worlds to create various structures. The tiles are 15x15 pixels and can be placed along a grid of 11x15. Most tiles are static and don't animate or have any sort of effect, however, some like water and lava, have a flowing animation. As of the latest update, there are a total of 67 different tiles. 
 
 # List of Tiles
 
