@@ -1,5 +1,12 @@
 Tiles are different pixelated squares that the player can place down in their worlds to create various structures. The tiles are 15x15 pixels and can be placed along a grid of 11x15. Most tiles are static and don't animate or have any sort of effect, however, some like water and lava, have a flowing animation. As of the latest update, there are a total of 67 different tiles. 
 
+# Usage 
+
+Tiles can be selected either through the number keys, or by opening the palette and clicking on the desired tile. The tiles that are chosen with the number keys can be changed through pressing the appropriate number key on a tile selected in the palette. Alternatively, players can change the tiles chosen with the number keys by choosing a theme when creating the world. 
+
+When a tile is selected, it’s silhouette will be shown and the player can then click to place the tile in the world. 
+
+Players can delete tiles by hovering over them and pressing “D”. 
 # List of Tiles
 
 * Grass
