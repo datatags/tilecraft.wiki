@@ -122,7 +122,9 @@ Players can delete tiles by hovering over them and pressing “D”.
 * \+ Added 3.0 Tile 
 * \+ Added Swamp Grass Tile 
 * \+ Added Flower Grass Tile
-
+## TileCraft 1.10 - The Creepy Update
+* \+ Added the Creepy Tiles made by TheRealScratchBot 
+* \+ Added Jack O’ Lantern Tile
 
 
 
