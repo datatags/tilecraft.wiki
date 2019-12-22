@@ -75,6 +75,8 @@ Players can delete tiles by hovering over them and pressing “D”.
 * Creepy Metal
 * Creepy Themed
 * Jack O' Lantern
+* Leaves
+* Ice
 
 # History
 ## TileCraft Beta 0.0
@@ -125,6 +127,10 @@ Players can delete tiles by hovering over them and pressing “D”.
 ## TileCraft 1.10 - The Creepy Update
 * \+ Added the Creepy Tiles made by TheRealScratchBot 
 * \+ Added Jack O’ Lantern Tile
+## TileCraft 2.0 - The Ultimate Update
+* \+ Added Leaves Tile
+* \+ Added Ice Tile
+* \+ Added 13 colors of Cloth Tiles
 
 
 
