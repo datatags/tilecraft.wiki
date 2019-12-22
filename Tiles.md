@@ -6,7 +6,8 @@ Tiles can be selected either through the number keys, or by opening the palette 
 
 When a tile is selected, it’s silhouette will be shown and the player can then click to place the tile in the world. 
 
-Players can delete tiles by hovering over them and pressing “D”. 
+Players can delete tiles by hovering over them and pressing “D”. If the player is using Touch Mode, they can open the touch menu and enable Delete Tile Mode (The icon with the “X”) and clicking the desired tile.
+
 # List of Tiles
 
 * Grass
