@@ -14,5 +14,5 @@ Debug Mode is enabled/disabled if Secret Settings are changed. Debug Mode serves
 ## List of Debug Mode Changes
 * When deleting a tile, it will show which tile is being removed from the save data
 * The "version#" will appear at the top-left corner
-* Errors when loading worlds will be more specific (See List of Errors for more info)
+* Errors when loading worlds will be more specific (See [List of Errors](https://github.com/datatags/tilecraft/wiki/List-of-Errors) for more info)
   
