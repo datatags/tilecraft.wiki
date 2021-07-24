@@ -6,5 +6,8 @@ world code.
 
 # List of Entities
 * Fire
+* > Animates and can spread to other tiles. Some tiles are fireproof, so fire will not spread to them.
 * Pig
+* > Moves around and oinks.
 * Sheep
+* > Moves around and baas.
