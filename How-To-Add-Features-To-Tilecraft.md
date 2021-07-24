@@ -1,12 +1,12 @@
-IF you enjoy playing TileCraft, you may want to remix the project to add something new to the game, whether it's new tiles, a new interface, etc. This page will explain how you can successfully add new, fun features to your TileCraft remix.
+If you enjoy playing TileCraft, you may want to remix the project to add something new to the game, whether it's new tiles, a new interface, etc. This page will explain how you can successfully add new, fun features to your TileCraft remix.
 
 # General Help
 
-Whether you adding tiles or new interface packs, these steps are essential:
+Whether you're adding tiles or new interface packs, these steps are essential:
 
-1. Make sure your using the _current_ version of the game. This will usually be the top project in the TileCraft Studio, or you can use GitHub.
+1. Make sure you're using the _current_ version of the game. This will usually be the top project in the TileCraft Studio, or you can use GitHub.
 
-2. Make sure what your adding isn't already a feature. Before you add, say, a new tile, check the "tiles" sprite to see if it's already a thing. We don't want 2 types of Flower Grass or Lava!
+2. Make sure what you're adding isn't already a feature. Before you add, say, a new tile, check the "tiles" sprite to see if it's already a thing. We don't want 2 types of Flower Grass or Lava!
 
 # Adding Tiles
 
